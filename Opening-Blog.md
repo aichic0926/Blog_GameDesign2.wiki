@@ -5,7 +5,7 @@ I am very interested in both video games and board games, so doing either of the
 ### Video Game
 I have played many 2D/2.5D action games and roguelike games. I like games with strong storylines and convey messages.
 ### Board Game
-I enjoy different types of tabletop games, especially those abstract strategic ones. 
+I enjoy different types of tabletop games, especially those abstract strategic ones like: Azul, Patchwork, etc.
 ## Skills
 ### Design
 I have some experience in game design. I spent the past summer in Funplus, a game production company, as a game designer intern. Also, I attended one game jam as the only game designer on the team. Level design is what I feel most passionate about in game design, while I also explore a lot in system, battle, and world design. In addition, what I learned in com arts has helped me a lot in visual storytelling and interacting with audiences.
